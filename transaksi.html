@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Transaksi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <img src="Logo Perpustakaan Digital modern.png" class="logo">
+    <h1>Transaksi Perpustakaan</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="transaksi.html">Transaksi</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Form Transaksi</h2>
+    <form id="formTransaksi">
+        <label>Nama Transaksi</label>
+        <input type="text" id="nama">
+
+        <label>Jumlah</label>
+        <input type="number" id="jumlah">
+
+        <label>Kategori</label>
+        <input type="text" id="kategori">
+
+        <button type="submit">Simpan</button>
+        <p id="error"></p>
+    </form>
+
+    <h3><a href="#daftar">Daftar Transaksi</a></h3>
+
+    <table id="daftar">
+        <tr>
+            <th>Nama Transaksi</th>
+            <th>Jumlah</th>
+            <th>Kategori</th>
+        </tr>
+        <tr>
+            <td>Peminjaman Buku</td>
+            <td>2</td>
+            <td>Fiksi</td>
+        </tr>
+    </table>
+</main>
+
+<footer>
+    <p>&copy; 2026 Perpustakaan Digital</p>
+</footer>
+
+</body>
+</html>

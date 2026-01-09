@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS khusus halaman login */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #ecf0f1;
+        }
+
+        .login-box {
+            background: white;
+            padding: 30px;
+            width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .login-box h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .login-box button:hover {
+            background-color: #2980b9;
+        }
+
+        .login-box a {
+            display: block;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #3498db;
+        }
+
+        #error {
+            color: red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>Login</h2>
+    <form id="formLogin">
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button type="submit">Masuk</button>
+        <p id="error"></p>
+    </form>
+    <a href="index.html">← Kembali ke Beranda</a>
+</div>
+
+<script>
+    document.getElementById("formLogin").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+        let error = document.getElementById("error");
+
+        if (user === "" || pass === "") {
+            error.textContent = "Username dan Password wajib diisi!";
+        } else {
+            alert("Login berhasil!");
+            window.location.href = "index.html";
+        }
+    });
+</script>
+
+</body>
+</html>
